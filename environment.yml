@@ -1,6 +1,6 @@
 name: MetagenomicTaxonomizer
 channels:
-  - r
+  - https://conda.anaconda.org/r/linux-64
   - hcc
   - https://conda.anaconda.org/t/HC-83c774c8-94fe-4b2f-b0b2-22cd71073412/hcc
   - conda-forge

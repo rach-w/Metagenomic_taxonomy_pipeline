@@ -122,6 +122,7 @@ params.local_blast_nt = false
 params.local_diamond = false
 params.blast_tax_dir = false
 params.ncbi_tax_dir = false
+params.tax_db_out_dir = "${params.outDir}/taxonomy_databases/"
 params.ncbi_tax_db = "ncbi_taxonomy.sqlite3"
 
 
